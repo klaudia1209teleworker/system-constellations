@@ -144,6 +144,7 @@ Claude Design 的 HTML／ZIP 解壓放在 **`專案根目錄的 `design-input/`*
 | [rules/README.md](rules/README.md) | 規則檔列表、編號、Claude Design 三件套、metadata、快速上手 |
 | [prd/README.md](prd/README.md) | PRD 結構、`rules/project/`、**衝突裁決與 stub** |
 | [scripts/SYNC-CURSOR-RULES.md](../scripts/SYNC-CURSOR-RULES.md) | 同步腳本、**Sync 後檢查清單** |
+| [../templates/consumer-sync/README.md](../templates/consumer-sync/README.md) | 消費端開工前 sync（hooks／kickoff；**手動**安裝，sync 不複製 hooks） |
 
 ---
 
@@ -156,4 +157,4 @@ Claude Design 的 HTML／ZIP 解壓放在 **`專案根目錄的 `design-input/`*
 5. 依專案需要刪除不需要的規則子集（例如整包移除 `rules/claude-design/`）。**技術棧寫在該專案 `AGENTS.md`／`package.json`／`project/`，不要靠共用規則指定。** `_stack` 僅在 Next 專案被 globs 載入。若 `_handoff` 路徑仍衝突，再 stub 並在 `project/` 建專案版 handoff。  
 6. 在 **`prd/`** 依 [prd/README.md](prd/README.md) 自行新增 PRD 檔案（本倉庫不附範本業務內容檔）。
 
-**之後要對齊上游新版**：在本倉庫執行 [scripts/sync-cursor-rules.sh](../scripts/sync-cursor-rules.sh)（說明見 [scripts/SYNC-CURSOR-RULES.md](../scripts/SYNC-CURSOR-RULES.md)），可保留已填 `ci.mdc` 與 `prd/` 內既有 Markdown；**sync 後務必跑檢查清單**（stub 可能被還原）。
+**之後要對齊上游新版**：在本倉庫執行 [scripts/sync-cursor-rules.sh](../scripts/sync-cursor-rules.sh)（說明見 [scripts/SYNC-CURSOR-RULES.md](../scripts/SYNC-CURSOR-RULES.md)），可保留已填 `ci.mdc` 與 `prd/` 內既有 Markdown；**sync 後務必跑檢查清單**（stub 可能被還原）。若希望每次開 Agent 前自動 sync，見 [templates/consumer-sync/](../templates/consumer-sync/)（各專案手動安裝；**不同步** `AGENTS.md`／`agents/`，**不**強覆寫 `hooks.json`）。

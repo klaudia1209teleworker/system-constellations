@@ -1,0 +1,40 @@
+---
+description: 開工前確認已從上游 cursor-rules 同步共用規則（Cloud soft kickoff）
+alwaysApply: true
+---
+
+# 開工前同步 Cursor Rules
+
+## 何時
+
+每個**新任務／新 Agent 對話**開始改程式或做架構判斷前，先確認本專案的共用 `.cursor/rules/` 已對齊上游。
+
+## 必做
+
+1. **本機／self-hosted**：若已安裝 `sessionStart` hook，先看本回合是否已有 sync 摘要（`additional_context` 或 `.cursor/hooks/last-sync-cursor-rules.log`）。沒有摘要時，執行：
+
+   ```bash
+   .cursor/hooks/sync-cursor-rules-on-start.sh
+   ```
+
+   或：
+
+   ```bash
+   "${CURSOR_RULES_SOURCE:-$HOME/Projects/cursor-rules}/scripts/sync-cursor-rules.sh" \
+     --source "${CURSOR_RULES_SOURCE:-$HOME/Projects/cursor-rules}" .
+   ```
+
+2. **Hosted Cloud Agent**：平台**不會**跑 `sessionStart`。開工第一個動作應為上述 sync（或專案的 `npm run sync:cursor-rules`／`make sync-cursor-rules`），再繼續需求。
+
+3. Sync 後若本專案曾 stub 共用規則或使用 `rules/project/` 裁決：依上游 `scripts/SYNC-CURSOR-RULES.md` 的 **Sync 後檢查清單**快速確認。
+
+## 不要做
+
+- 不要同步或覆寫 `AGENTS.md`／`CLAUDE.md`、`.cursor/agents/`、`rules/project/`。
+- 不要用上游範本整檔覆蓋本專案已客製的 `.cursor/hooks.json`。
+- 不要為了「對齊規則」更換本專案技術棧（見 `000-core-workflow`）。
+
+## 環境變數（可選）
+
+- `CURSOR_RULES_SOURCE`：上游路徑（預設 `~/Projects/cursor-rules`）
+- `CURSOR_RULES_GIT_PULL=1`：sync 前對上游 `git pull --ff-only`（**預設關閉**）

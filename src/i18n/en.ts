@@ -4,7 +4,7 @@ export const en: SiteContent = {
   meta: {
     title: 'Constellation Facilitation & Energetic/Spiritual Development | Stephen Victor',
     description:
-      'Constellation Facilitation and Energetic/Spiritual Development Training with Stephen Victor—Classical Hellinger focus, personal growth, and energy work. Taipei, March–December 2027. Contact via official Line.',
+      'Constellation Facilitation and Energetic/Spiritual Development Training with Stephen Victor—Classical Hellinger focus; personal spiritual growth woven into case constellations; energy work. Taipei, March–December 2027, 21 days. Contact via official Line.',
   },
   nav: {
     aria: 'Page navigation',
@@ -13,7 +13,7 @@ export const en: SiteContent = {
       { href: '#terms', label: 'Terms' },
       { href: '#certification', label: 'Certificates' },
       { href: '#teacher', label: 'Teacher' },
-      { href: '#overview', label: 'Dates & venue' },
+      { href: '#overview', label: 'Dates & fees' },
     ],
     langZh: '中文',
     langEn: 'EN',
@@ -31,12 +31,12 @@ export const en: SiteContent = {
     lead: 'This training is more than a constellation facilitator training. It is also a personal and spiritual development seminar.',
     paragraphs: [
       'For Stephen, preparing facilitators means more than teaching how to run a constellation. Facilitators need deeper personal spiritual growth, a fuller capacity to understand and read energy and the Field, and enough healing in themselves to be ready to offer true healing.',
-      'That is why Stephen holds his own standards for recruitment, and why the training runs longer. The curriculum holds three themes—facilitator training, personal spiritual growth, and energy studies—so that by the end, every student has meaningful personal spiritual growth and healing, whether or not they go on to practice as a facilitator.',
+      'That is why Stephen holds his own standards for recruitment. Personal spiritual growth is woven into case constellations whenever possible—Stephen considers this the best way for students to learn—so that by the end, every student has meaningful personal spiritual growth and healing, whether or not they go on to practice as a facilitator.',
     ],
     themesTitle: 'Three themes',
     themes: [
       'Constellation facilitator training',
-      'Personal spiritual growth',
+      'Personal spiritual growth (woven into case work)',
       'Energy studies',
     ],
     audienceTitle: 'Who it is for',
@@ -49,9 +49,10 @@ export const en: SiteContent = {
     facts: [
       {
         label: 'Format',
-        value: 'Ten months · three days each month (weekends) · 30 days total',
+        value:
+          'Ten months · 21 days total (mostly weekend pairs; three days in October)',
       },
-      { label: 'When', value: 'March–December 2027' },
+      { label: 'When', value: 'March–December 2027 · 9:30–16:30' },
       {
         label: 'Where',
         value: 'Taipei, near Nanjing Sanmin MRT Station',
@@ -66,8 +67,9 @@ export const en: SiteContent = {
   },
   curriculum: {
     title: 'Curriculum',
-    eyebrow: 'Including personal spiritual growth and energy studies',
-    lead: 'This training is more than a constellation facilitator training. It is also a personal and spiritual development seminar.',
+    eyebrow:
+      'Personal spiritual growth woven into case work; including energy studies',
+    lead: 'This training is more than a constellation facilitator training. It is also a personal and spiritual development seminar. Personal spiritual growth is woven into case constellations whenever possible.',
     section1: 'I. Context',
     pillars: [
       {
@@ -75,8 +77,8 @@ export const en: SiteContent = {
         body: 'Includes constellations on students’ own life issues.',
       },
       {
-        title: 'Personal spiritual growth',
-        body: 'A seminar focused on personal and spiritual development.',
+        title: 'Personal spiritual growth (woven into case work)',
+        body: 'Not a separate long-block or separate-day module; woven into case constellations—Stephen considers this the best way for students to learn.',
       },
       {
         title: 'Energy studies',
@@ -178,24 +180,24 @@ export const en: SiteContent = {
       { title: 'Incomplete Reaching Out Movement' },
       { title: 'Energy and Non-Ordinary Perception Training' },
       {
-        title: 'Personal and Energetic Development',
+        title:
+          'Personal and Energetic Development (woven into case work)',
         bullets: [
           'Presuppositions',
           'Andean Mysticism',
           'Three Realms of a person: Physical Body, Psychological, Energetic',
+          'Personal spiritual growth is woven into case constellations whenever possible—not as a separate long-block or separate-day module.',
           'Others, as the Field of the group requires',
         ],
       },
     ],
-    topicsNote:
-      'Stephen may also introduce other teaching as the Field of the group requires during the course.',
   },
   terms: {
     title: 'Terms and conditions',
     lead: 'Competent constellation facilitators have done—and continue doing—the growth work necessary to change, to heal, and to become the people they are here to be… to fulfill the purpose of their Life.',
     attendanceTitle: 'Attendance',
     attendanceItems: [
-      'Students must attend all sessions (30 days).',
+      'Students must attend all sessions (21 days).',
       'If absolutely necessary, students may be absent for no more than three days; they will be required to demonstrate knowledge of the missed material.',
       'Making up for direct experiential losses will be sorted out on an individual basis.',
     ],
@@ -273,7 +275,7 @@ export const en: SiteContent = {
       note: 'Students will not have to demonstrate constellation beginning competency.',
       body: '',
       bullets: [
-        'Attend all sessions (thirty days).',
+        'Attend all sessions (twenty-one days).',
         'Students may miss up to three days: they will have to meet with other students and demonstrate to Stephen they have been apprised of the content they missed.',
         'Students will need to be present, attentive, and participate fully throughout the training—no mobile phones (except breaks).',
         'Students will need to do the homework and embody the presuppositions proffered.',
@@ -284,7 +286,7 @@ export const en: SiteContent = {
       note: 'Students will be assessed and evaluated on the following.',
       body: '',
       bullets: [
-        'Attending all training days and sessions; up to three days’ absence with the same catch-up demonstration to Stephen.',
+        'Attending all training days and sessions (twenty-one days); up to three days’ absence with the same catch-up demonstration to Stephen.',
         'Successfully completing homework assignments.',
         'Consciously managing a resourceful and contributing personal presence during training sessions.',
         'Consciously managing Attention during training sessions—mobile phones switched off except during breaks.',
@@ -338,14 +340,16 @@ export const en: SiteContent = {
     ],
   },
   overview: {
-    title: 'Dates & venue',
-    lead: 'Ten months · three days each month (weekends) · 30 days total. Contact the official Line account if you are interested.',
+    title: 'Dates, venue & fees',
+    lead: 'Ten months · 21 days total (March–December 2027). Fees and payment options below; enroll via official Line.',
     facts: [
       { label: 'When', value: 'March–December 2027' },
       {
         label: 'Structure',
-        value: 'Three days each month (weekends), 30 days in total',
+        value:
+          'Ten months · 21 days (mostly weekend pairs; three days in October)',
       },
+      { label: 'Hours', value: '9:30–16:30' },
       {
         label: 'Where',
         value: 'Taipei, near Nanjing Sanmin MRT Station',
@@ -360,47 +364,78 @@ export const en: SiteContent = {
     scheduleMonthLabel: 'Month',
     scheduleDaysLabel: 'Class dates',
     schedule: [
-      {
-        month: 'March',
-        days: 'Mar 6 (Sat), Mar 7 (Sun), Mar 21 (Sun)',
-      },
-      {
-        month: 'April',
-        days: 'Apr 17 (Sat), Apr 18 (Sun), Apr 25 (Sun)',
-      },
-      {
-        month: 'May',
-        days: 'May 16 (Sun), May 22 (Sat), May 23 (Sun)',
-      },
-      {
-        month: 'June',
-        days: 'Jun 12 (Sat), Jun 13 (Sun), Jun 20 (Sun)',
-      },
-      {
-        month: 'July',
-        days: 'Jul 10 (Sat), Jul 11 (Sun), Jul 18 (Sun)',
-      },
-      {
-        month: 'August',
-        days: 'Aug 14 (Sat), Aug 15 (Sun), Aug 22 (Sun)',
-      },
-      {
-        month: 'September',
-        days: 'Sep 11 (Sat), Sep 12 (Sun), Sep 19 (Sun)',
-      },
+      { month: 'March', days: 'Mar 6 (Sat), Mar 7 (Sun)' },
+      { month: 'April', days: 'Apr 17 (Sat), Apr 18 (Sun)' },
+      { month: 'May', days: 'May 22 (Sat), May 23 (Sun)' },
+      { month: 'June', days: 'Jun 12 (Sat), Jun 13 (Sun)' },
+      { month: 'July', days: 'Jul 10 (Sat), Jul 11 (Sun)' },
+      { month: 'August', days: 'Aug 14 (Sat), Aug 15 (Sun)' },
+      { month: 'September', days: 'Sep 11 (Sat), Sep 12 (Sun)' },
       {
         month: 'October',
-        days: 'Oct 10 (Sun), Oct 11 (Mon), Oct 17 (Sun)',
+        days: 'Oct 9 (Sat), Oct 10 (Sun), Oct 11 (Mon)',
+      },
+      { month: 'November', days: 'Nov 13 (Sat), Nov 14 (Sun)' },
+      { month: 'December', days: 'Dec 11 (Sat), Dec 12 (Sun)' },
+    ],
+    feesTitle: 'Fees & payment',
+    feesLead:
+      'Returning students NTD 178,000; new students NTD 198,000. Deposit and remaining balance in stages; remittance order determines enrollment sequence.',
+    fees: [
+      {
+        title:
+          'Returning students (prior workshop or 1:1; public sessions excluded)',
+        price: 'NTD 178,000',
+        note: 'Deposit of $48,000 due by 18 Dec 2026 to complete enrollment.',
+        steps: [
+          {
+            title: 'Deposit',
+            body: 'Pay $48,000 by 18 Dec 2026. Remaining balance after class confirmation via official Line; deposit refunded in full if the class does not open.',
+          },
+          {
+            title: 'Pay in full',
+            body: 'Pay remaining $130,000 between 1 Jan and 15 Feb 2027.',
+          },
+          {
+            title: 'Four installments',
+            body: '$32,500 each, due by 15 Feb, 10 May, 10 Aug, and 10 Nov 2027.',
+          },
+        ],
       },
       {
-        month: 'November',
-        days: 'Nov 13 (Sat), Nov 14 (Sun), Nov 21 (Sun)',
-      },
-      {
-        month: 'December',
-        days: 'Dec 11 (Sat), Dec 12 (Sun), Dec 19 (Sun)',
+        title: 'New students (including public-session-only participants)',
+        price: 'NTD 198,000',
+        note: 'Deposit of $48,000 due by 18 Dec 2026 to complete enrollment.',
+        steps: [
+          {
+            title: 'Deposit',
+            body: 'Pay $48,000 by 18 Dec 2026. Remaining balance after class confirmation via official Line; deposit refunded in full if the class does not open.',
+          },
+          {
+            title: 'Pay in full',
+            body: 'Pay remaining $150,000 between 1 Jan and 15 Feb 2027.',
+          },
+          {
+            title: 'Four installments',
+            body: '$37,500 each, due by 15 Feb, 10 May, 10 Aug, and 10 Nov 2027.',
+          },
+        ],
       },
     ],
+    remittanceTitle: 'Remittance',
+    remittanceFacts: [
+      {
+        label: 'Bank account',
+        value:
+          '112-10-1202760 (enrollment sequence by remittance time)',
+      },
+      {
+        label: 'Capacity',
+        value: 'Full at 20; class opens only with 12 or more',
+      },
+    ],
+    feesNote:
+      'Confirm enrollment and payment via official Line; this site does not submit an online registration form.',
     cta: 'Contact via official Line',
   },
   line: {

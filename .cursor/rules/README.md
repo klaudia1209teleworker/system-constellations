@@ -82,6 +82,8 @@ HTML 不作為正式路由頁「掛」進 Next，而是當**轉元件的輸入**
 ├── 305-consent-mode.mdc               # Consent Mode v2（GTM／dataLayer／同意橫幅；僅未登入公開頁）
 ├── 306-ga4-datalayer-events.mdc       # GA4 事件 dataLayer.push（格式／GTM／範例／TS 封裝）
 ├── 307-gtm-container.mdc              # 網站預設埋設 GTM Container（單一入口／識別碼／片段）
+├── 308-google-search-ranking.mdc      # 排名決策／流量診斷（主張標來源；非排名成因先排除）
+├── 309-google-search-content-spam.mdc # 內容品質與 spam 邊界（helpful-content／E-E-A-T）
 │
 └── # 開發流程
     ├── 400-git-commit.mdc            # Git Commit、推送 GitHub 與日期制 Release Note
@@ -154,6 +156,8 @@ alwaysApply: false
 
 | 日期 | 檔案 | 變更摘要 |
 |------|------|----------|
+| 2026-12-02 | `templates/consumer-sync/`、`SYNC-CURSOR-RULES.md`、根 README、`.cursor/README` | 消費端開工前 sync 範本（sessionStart hook／kickoff／別名）；git pull 預設關；強調不同步 AGENTS／agents、不強覆寫 hooks |
+| 2026-12-02 | `308`、`309`、`300`、`301`、`304`、`AGENTS.md` | 新增排名決策與內容／spam 邊界規則；`300`／`301`／`304` 交叉引用；完整 E-E-A-T／自評只在 `309` |
 | 2026-10-19 | `003`、`000`、`AGENTS.md` | 收緊子代理：僅新畫面／新流程／可見行為或權限變更才主動開；同一件事 Claude／GPT 各最多一次；禁止探索用 Task |
 | 2026-10-18 | `003`、`000`、`AGENTS.md`、`.cursor/README.md`、`SYNC-CURSOR-RULES.md` | `003` 收成總委派：介面與文案給 GPT、規格抓漏給 Claude Opus（阻擋最多 3 題）、程式留主代理；檔名不改 |
 | 2026-10-18 | `003`、`000`、`AGENTS.md` | 介面／版面／視覺／元件設計委派子代理；呼叫時指定 `gpt-5.6-sol-medium`；`.cursor/agents/` 只定角色與流程，sync 不同步 |
