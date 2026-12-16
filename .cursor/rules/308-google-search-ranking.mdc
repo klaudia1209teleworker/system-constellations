@@ -1,0 +1,133 @@
+---
+description: Google 搜尋排名決策規則 — 主張標來源、禁止保證名次；流量下跌先排除非排名成因（規劃／審計／診斷時載入）
+globs:
+  - "**/components/seo/**/*.tsx"
+  - "**/pages/**/*.tsx"
+  - "**/app/**/page.tsx"
+  - "**/src/app/**/*.tsx"
+  - "**/schemas/**/*.ts"
+alwaysApply: false
+---
+
+# Google 搜尋排名：事實與決策規則
+
+規劃、審計、撰寫 SEO／GEO，診斷排名或流量變化，回應核心／spam 更新，或主張「Google 如何排名」時套用本檔。
+
+內容品質自評與 spam 邊界見 `309-google-search-content-spam.mdc`（禁止與本檔雙寫）。頁面 meta／Schema／渲染實作見 `300`–`304`。
+
+## 來源與新鮮度
+
+- 來源：Google Search Central「Ranking」區塊（hub＋子頁），讀稿日 2026-11-27。
+- 「Google 文件」＝轉述官方；「Derived」＝據此推得的工作規則，非 Google 原文。
+- **Search Status Dashboard 更新清單是活資料**——任務依賴時再查，不要寫死進規則。
+- 任務依賴日期、時程或資格規則時：**主張前必須重查 live 頁**。
+
+## 排名模型（精簡）
+
+Google 文件：
+
+- 各結果類型（網頁、圖、影、輪播、AI Overviews）皆以對查詢的**有用性**判斷；AI Overviews／AI Mode 來源亦以有用性選取。
+- 有機排名不販售；廣告與商業關係不影響有機排名。除法遵與已公開內容政策外，不手動調排名。
+- 品質標準見公開的 Search Quality Rater Guidelines。
+- **主要在頁級**運作；站級訊號會影響，但好站級訊號不抬升每一頁、差站級亦不沉沒每一頁。
+- 名次不固定；升降可能與站點無關。
+
+## 關鍵訊號（Derived）
+
+| 訊號 | Derived 規則 |
+|------|----------------|
+| Meaning | 為意圖寫作；不要硬塞 exact-match 用詞 |
+| Relevance | 完整涵蓋主題；**禁止**關鍵字灌水 |
+| Quality | 標明誰寫、依據為何、證據何在（細節與自評見 `309`） |
+| Usability | 僅在其他訊號大致相當時作決勝；**救不了弱內容** |
+| Context | 勿把單一排名當全球事實；紀錄 locale、語言、裝置 |
+
+## 具名系統（Derived）
+
+| 系統 | Derived 規則 |
+|------|----------------|
+| Deduplication | 同一意圖不要產出近重複頁 |
+| Site diversity | 勿指望以多頁／多子網域佔滿 SERP（通常每站至多約兩筆） |
+| Exact match domain | 勿把關鍵字網域當排名戰術推薦 |
+| Freshness | 為實質更新；**禁止**為「看起來新鮮」改日期 |
+| Original content | 聯播／重複內容設 `rel="canonical"` 指向主頁 |
+| Link analysis | 賺取連結；**禁止**買賣或製造連結 |
+| Passage ranking | 每節清楚標題＋可獨立成立的答案（實作見 `304`） |
+| Removal-based demotion | 大量有效版權／個資移除可拖累全站 |
+| Reviews system | 歸因前**重查**官方語言資格清單（勿寫死語言表） |
+| Spam detection | 違反 spam 政策＝超出範圍（見 `309`） |
+
+已併入核心排名、勿再當獨立現行系統：helpful content system、Panda、Penguin、Hummingbird。
+
+## 代理 MUST／MUST NOT
+
+MUST：
+
+- 每項建議綁定使用者有用性，並寫明使用者利益。
+- 每個主張標示：Google 文件／推得（inferred）／未驗證。
+- 回報站級下跌時，同時評估站級品質與單頁。
+- 每次排名觀察紀錄：查詢、國家、語言、裝置、日期。
+
+MUST NOT：
+
+- 承諾名次、排名或復原日期。
+- 把單一因素說成「就是」排名變化的成因。
+- 推薦 SEO 民俗速修（例如「拿掉某元素因為不利 SEO」）。
+- 以刪除內容作為第一反應。
+- 推薦任何牴觸 Google spam 政策的做法（見 `309`）。
+- 聲稱意見回饋或申訴會改變特定 URL 的排名。
+
+## 診斷：流量／排名變化
+
+來源：Google「Debugging drops in Google Search traffic」，讀稿日 2026-11-27。成功指標以 **impressions／clicks** 為重，勝過絕對名次。
+
+### 先排除非排名成因
+
+未完成下表前，**不要**歸因於演算法更新。
+
+| Check | Reading（判讀） |
+|-------|-----------------|
+| Reporting glitch | 同日期有列名資料異常 → 可解釋下跌 |
+| Seasonality | 去年同期同凹 → 季節需求 |
+| Changing interest | Trends 顯示全網需求降 → 需求，非排名 |
+| Click-through only | impressions 穩、clicks 掉 → title／snippet／rich result，非名次崩 |
+| Technical | 爬取／索引錯誤突增，或誤設 `noindex` |
+| Security | 惡意軟體／釣魚警告會砍流量 |
+| Spam | Manual Actions 有列名動作 |
+| Site move | 近期改 URL → 波動預期中（中型站常需數週） |
+
+接著定位跌幅：與對照期比較；檢視查詢、頁面、國家、裝置、搜尋外觀；依 click 差排序頁面。全站 → Page indexing；一組頁 → URL Inspection 抽樣。
+
+### 若懷疑排名更新
+
+1. 查 [Search Status Dashboard](https://status.search.google.com/)（**現況為活資料**）：對照變化附近的更新起迄。
+2. 更新仍在 rollout → **停止分析**。
+3. 完成後至少再等**一整週**。
+4. 比較「完成後一週」與「開始前一週」。
+5. 依搜尋類型拆開：Web／Images／Video／News。
+6. 分類：
+   - 小跌（例：2→4）：勿激烈動作；可能自行回穩；好內容別動。
+   - 大且持續（例：前 10→29、跨多詞）：對全站再對重災頁跑 `309` 自評。
+7. 要改就做耐久改善（改寫／重組給讀者）；刪除是最後手段。
+8. 預期：效果可能數日到數月；數週後再查。復原可能等到下一次核心更新或未公告的小更新；更值得的內容可能持續排在前面。
+
+若沒有列出的更新對得上日期，**不要**歸因於更新。
+
+### 更新類型（穩定判讀；時程／申訴管道 live 查）
+
+| 類型 | 判讀 |
+|------|------|
+| Core update | 廣域、非針對特定站；下跌≠該頁「變壞」，可能是其他頁更能服務查詢 |
+| Spam update | 先對照 spam 政策；復原需系統長時間觀察合規（常以月計） |
+| Link spam update | 來自垃圾連結的排名利益被拿掉後**無法**指望回到舊名次 |
+| Reviews system | 持續改進；多為頁級；評論內容占比高的站可能站級評估 |
+
+監控入口、意見回饋格式、各類申訴管道（含法遵／DMA 等）**易變**——需要時查官方「Stay informed」「Submit feedback」與 Search Console，不要寫死日期或表單。
+
+## 參考（過期時核對）
+
+- https://developers.google.com/search/docs/ranking
+- https://developers.google.com/search/docs/appearance/ranking-systems-guide
+- https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops
+- https://developers.google.com/search/docs/appearance/core-updates
+- https://status.search.google.com/

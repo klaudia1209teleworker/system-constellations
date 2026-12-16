@@ -6,7 +6,7 @@
 2. `#terms` — 條款
 3. `#certification` — 證書
 4. `#teacher` — 講師
-5. `#overview` — 日期地點
+5. `#overview` — 日期費用（含課表、費用與匯款）
 
 - 前言區塊（`#intro`）仍保留於頁面，**不**列入導覽
 - 中英切換**不**放在導覽列；置於 Hero 右上角（`LanguageSwitcher`）

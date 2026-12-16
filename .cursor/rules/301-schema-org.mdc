@@ -17,6 +17,7 @@ alwaysApply: false
 - 每個頁面至少包含一個主要 Schema 類型
 - 確保數據與頁面可見內容一致
 - 使用 Google Rich Results Test 驗證
+- **禁止**為排名捏造頁上看不見的評價、FAQ、作者等事實（可見內容原則見 `304`；spam 邊界見 `309-google-search-content-spam.mdc`）
 - **放哪些節點、`LocalBusiness` 放哪裡、`publisher` 只用 `@id`**：見 `304-generative-search-optimization`。本檔只示範語法
 
 ## 實體參照

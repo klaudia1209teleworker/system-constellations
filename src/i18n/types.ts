@@ -144,6 +144,17 @@ export interface SiteContent {
     scheduleMonthLabel: string
     scheduleDaysLabel: string
     schedule: { month: string; days: string }[]
+    feesTitle: string
+    feesLead: string
+    fees: {
+      title: string
+      price: string
+      note?: string
+      steps: { title: string; body: string }[]
+    }[]
+    remittanceTitle: string
+    remittanceFacts: LabelValue[]
+    feesNote: string
     cta: string
   }
   line: {

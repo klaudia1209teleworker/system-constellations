@@ -1,0 +1,147 @@
+---
+description: Google 搜尋內容品質與 spam 邊界 — helpful-content 自評、E-E-A-T、Who／How／Why、禁止違規戰術（寫／審內容與 SEO 戰術時載入）
+globs:
+  - "**/components/seo/**/*.tsx"
+  - "**/pages/**/*.tsx"
+  - "**/app/**/page.tsx"
+  - "**/src/app/**/*.tsx"
+  - "**/schemas/**/*.ts"
+  - "**/scripts/generate*.{ts,js}"
+alwaysApply: false
+---
+
+# Google 搜尋：內容品質與 Spam 邊界
+
+撰寫、產生、重組或審計頁面內容／範本／連結／轉址／大量建頁，或評估某 SEO／GEO 戰術是否允許時套用本檔。
+
+排名系統、流量診斷與更新判讀見 `308-google-search-ranking.mdc`（禁止與本檔雙寫）。頁面作者區、引用標記等**實作細節**見 `300`；可摘錄結構與「只寫可見事實」見 `304`——本檔放政策與自評完整版。
+
+## 來源與範圍
+
+- 來源：Google「Creating helpful, reliable, people-first content」與「Spam policies for Google web search」，讀稿日 2026-11-27。
+- 「Google 文件」＝轉述官方；「Derived」＝推得規則。
+- Spam 政策會變：**合規最終判斷前必須重查 live 頁**。
+
+## 核心測試
+
+Google 文件：排名系統優先服務「為人」的內容，而非為操弄排名而做的內容。SEO 用在 people-first 內容上才有意義。
+
+Derived：產出或改內容前先答——「若沒有搜尋引擎，這份內容會不會以這個形式存在？」若否 → 停止並提出質疑。
+
+## 自評清單（先全站，再重災頁）
+
+理想由與站點無關的審稿者執行。
+
+**內容與品質（目標：是）**
+
+- 原創資訊、研究、報導或分析
+- 對主題有實質、完整處理，而非只寫顯而易見的部分
+- 相對來源有明確加值，而非改寫
+- 標題／主標如實描述、不誇大
+- 值得收藏、分享或當參考引用
+- 比同查詢其他排名頁更強
+- 無明顯拼寫／體例／製作草率
+- 非大量量產或稀釋在眾多作者／站點
+
+**專業與信任（目標：是）**
+
+- 清楚來源、專業證據、作者與站點背景
+- 站點被視為該主題權威
+- 由確實懂題的人撰寫或審閱
+- 無易查證的事實錯誤
+
+**People-first（目標：是）**
+
+- 直接造訪（非經搜尋）的真實受眾仍覺得有用
+- 展現第一手經驗與深度
+- 站點有主要目的或焦點
+- 讀者離開時已足夠達成目標，不必再搜一次
+
+**搜尋引擎優先警示（目標：否）**
+
+- 主要為了吸引搜尋流量而做
+- 廣撒多主題指望有些會排上
+- 大量自動化跨多主題
+- 多為摘要他人而無加值
+- 追逐與既有受眾無關的趨勢
+- 為凑字數而寫（Google：無偏好字數）
+- 無專業卻為流量進入利基
+- 承諾不存在的答案（例：未確認的上市日）
+- 無實質變更卻改日期
+- 大量增刪內容只為「看起來新鮮」（Google：無益）
+
+## E-E-A-T 與主內容（決策硬句）
+
+Google 文件：
+
+- E-E-A-T＝經驗、專業、權威、信任；**信任最重要**；不必四項齊全。
+- E-E-A-T **不是**單一排名因素；系統用多種訊號辨識相關特質。
+- 影響健康、財務、安全或社會福祉（YMYL）的主題權重更高。
+- 品質評分員不直接控制排名，其資料不直接進排名。
+- 主內容＝直接完成頁面目的者（文字／媒體／互動工具／UGC／分頁區／標題等）。
+- 評分看努力、原創、才能／技巧、正確性；標來源不能取代原創努力；YMYL 須對齊既有專家共識。
+
+Derived：
+
+- **禁止**把 E-E-A-T 稱為「一個排名因素」或提出「E-E-A-T 分數」。
+- 頁面體驗是多方面綜合，不是一兩個指標。
+
+作者區塊、引用、日期等**怎麼畫在頁上** → `300`；勿在本檔重寫實作範例。
+
+## Who／How／Why
+
+| 問題 | Derived 規則 |
+|------|----------------|
+| Who | 只用真實作者；**禁止**捏造人設、憑證、AI 大頭照假身分 |
+| How | 讀者合理會問時，揭露製作方式／自動化或 AI 使用 |
+| Why | 每批內容記下使用者目的；以操弄排名為主的自動化／AI＝spam |
+
+## Spam 邊界（精簡）
+
+Google 文件：spam＝欺騙使用者或操弄搜尋（含操弄 Search 內生成式 AI 回答）的手法；適用網頁結果與 Discover；未列手法仍可能處置。被駭內容亦當 spam／搜尋事故。
+
+| 手法 | 禁止 | 允許（摘要） |
+|------|------|----------------|
+| Cloaking | 對爬蟲與使用者給不同內容 | 依 Flexible Sampling，付費牆讓 Google 看到完整gated 內容 |
+| Doorway | 近重複的城市／地區／查詢變體頁導向同一目的 | 有差異且有用的在地頁 |
+| Expired domain abuse | 買過期網域主要為排低價值內容 | 舊網域做全新原創站 |
+| Hidden text／links | 白底白字、移出畫面、零字級／透明度、單字元連結 | accordion／tab／tooltip、僅螢幕閱讀器文字 |
+| Keyword stuffing | 不自然重複；無加值的城市／電話清單 | 自然用語 |
+| Link spam | 買賣／交換連結求排名；自動化建連；優化錨點洗稿等 | 付費／贊助連結標 `rel="sponsored"` 或 `nofollow` |
+| Machine-generated traffic | 未經許可對 Google 自動查詢（含爬 SERP 查排名） | 經授權的資料存取 |
+| Scaled content abuse | 大量為排名而產（AI／爬取／翻譯／同義改寫／拼接）且無加值 | 有加值的生成內容；否則排除出 Search |
+| Scraping | 重刊或輕改他人內容無加值／無引用 | 引用並有原創貢獻 |
+| Site reputation abuse | 第三方內容主要吸血宿主排名訊號 | 正規聯播新聞、受管 UGC、編輯專欄、面向讀者的廣告文、正確處理的聯盟連結 |
+| Sneaky redirects | 轉到使用者未預期的不同內容 | 站點搬遷、合併頁、登入後轉址 |
+| Thin affiliation | 聯盟頁複製商家文案無加值 | 原創評測、比較、價格資訊 |
+| UGC spam | 放任垃圾帳號／留言／上傳 | 有審核的使用者內容 |
+| Malicious／Misleading／Scam | 惡意軟體、假工具導騙廣告、假冒／假客服等 | 工具名實相符；惡意／詐欺無允許例外 |
+
+執法細節（人工處置、EEA 差異、再審請求）以 Search Console／官方 spam 政策為準——**合規裁決前 live 查**，本檔不寫死管道與地區表。
+
+## 代理 MUST／MUST NOT
+
+MUST：
+
+- 排名下跌後若要提議改內容，先跑上方自評（全站→重災頁）。
+- 贊助／付費／聯盟連結標 `rel="sponsored"` 或 `rel="nofollow"`。
+- 預設隱藏的 UI 內容須可經使用者可見互動到達。
+- 大量建頁前：陳述每頁使用者價值，並取得確認後再產。
+- 請求若符合上表禁止手法：標記風險並提出合規替代方案。
+
+MUST NOT：
+
+- 產生僅關鍵字／城市／查詢變體不同的門頁。
+- 依 user-agent 或 referrer 給不同內容。
+- 捏造作者、憑證、評價、測試結果或日期。
+- 為排名理由寫到目標字數。
+- 建置或推薦未經許可對 Google Search 自動查詢的工具。
+- 提議操弄 AI 生成答案的戰術；改為改善內容本身。
+- 對邊界案例給最終合規裁決；應陳述風險與因素並升級給人。
+
+## 參考（過期時核對）
+
+- https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+- https://developers.google.com/search/docs/essentials/spam-policies
+- https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
+- https://developers.google.com/search/docs/appearance/flexible-sampling
