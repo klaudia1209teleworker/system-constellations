@@ -255,48 +255,6 @@ export function ScheduleGrid({
   )
 }
 
-/** 費用對照 */
-export function PriceCompare({
-  columns,
-}: {
-  columns: {
-    title: string
-    price: string
-    note?: string
-    steps: { title: string; body: string }[]
-  }[]
-}) {
-  return (
-    <div className="mt-6 grid gap-8 md:grid-cols-2">
-      {columns.map((col) => (
-        <div key={col.title} className="border-t-2 border-primary pt-5">
-          <p className="text-sm font-medium tracking-wide text-muted">
-            {col.title}
-          </p>
-          <p className="mt-2 font-serif text-2xl font-bold text-primary">
-            {col.price}
-          </p>
-          {col.note ? (
-            <p className="mt-2 text-sm text-muted">{col.note}</p>
-          ) : null}
-          <ol className="mt-5 space-y-4">
-            {col.steps.map((step, i) => (
-              <li key={step.title}>
-                <p className="font-medium text-primary">
-                  {i + 1}. {step.title}
-                </p>
-                <p className="mt-1 text-sm leading-relaxed text-text">
-                  {step.body}
-                </p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      ))}
-    </div>
-  )
-}
-
 /** 章節目錄捷徑 */
 export function IndexLinks({
   items,

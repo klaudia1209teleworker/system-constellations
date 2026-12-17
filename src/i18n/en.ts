@@ -13,7 +13,7 @@ export const en: SiteContent = {
       { href: '#terms', label: 'Terms' },
       { href: '#certification', label: 'Certificates' },
       { href: '#teacher', label: 'Teacher' },
-      { href: '#overview', label: 'Dates & fees' },
+      { href: '#overview', label: 'Dates & venue' },
     ],
     langZh: '中文',
     langEn: 'EN',
@@ -340,8 +340,8 @@ export const en: SiteContent = {
     ],
   },
   overview: {
-    title: 'Dates, venue & fees',
-    lead: 'Ten months · 21 days total (March–December 2027). Fees and payment options below; enroll via official Line.',
+    title: 'Dates & venue',
+    lead: 'Ten months · 21 days total (March–December 2027). Contact the official Line account if you are interested.',
     facts: [
       { label: 'When', value: 'March–December 2027' },
       {
@@ -378,64 +378,6 @@ export const en: SiteContent = {
       { month: 'November', days: 'Nov 13 (Sat), Nov 14 (Sun)' },
       { month: 'December', days: 'Dec 11 (Sat), Dec 12 (Sun)' },
     ],
-    feesTitle: 'Fees & payment',
-    feesLead:
-      'Returning students NTD 178,000; new students NTD 198,000. Deposit and remaining balance in stages; remittance order determines enrollment sequence.',
-    fees: [
-      {
-        title:
-          'Returning students (prior workshop or 1:1; public sessions excluded)',
-        price: 'NTD 178,000',
-        note: 'Deposit of $48,000 due by 18 Dec 2026 to complete enrollment.',
-        steps: [
-          {
-            title: 'Deposit',
-            body: 'Pay $48,000 by 18 Dec 2026. Remaining balance after class confirmation via official Line; deposit refunded in full if the class does not open.',
-          },
-          {
-            title: 'Pay in full',
-            body: 'Pay remaining $130,000 between 1 Jan and 15 Feb 2027.',
-          },
-          {
-            title: 'Four installments',
-            body: '$32,500 each, due by 15 Feb, 10 May, 10 Aug, and 10 Nov 2027.',
-          },
-        ],
-      },
-      {
-        title: 'New students (including public-session-only participants)',
-        price: 'NTD 198,000',
-        note: 'Deposit of $48,000 due by 18 Dec 2026 to complete enrollment.',
-        steps: [
-          {
-            title: 'Deposit',
-            body: 'Pay $48,000 by 18 Dec 2026. Remaining balance after class confirmation via official Line; deposit refunded in full if the class does not open.',
-          },
-          {
-            title: 'Pay in full',
-            body: 'Pay remaining $150,000 between 1 Jan and 15 Feb 2027.',
-          },
-          {
-            title: 'Four installments',
-            body: '$37,500 each, due by 15 Feb, 10 May, 10 Aug, and 10 Nov 2027.',
-          },
-        ],
-      },
-    ],
-    remittanceTitle: 'Remittance',
-    remittanceFacts: [
-      {
-        label: 'Bank account',
-        value:
-          '112-10-1202760 (enrollment sequence by remittance time)',
-      },
-      {
-        label: 'Capacity',
-        value: 'Full at 20; class opens only with 12 or more',
-      },
-    ],
-    feesNote:
-      'Confirm enrollment and payment via official Line; this site does not submit an online registration form.',
     cta: 'Contact via official Line',
   },
   line: {
