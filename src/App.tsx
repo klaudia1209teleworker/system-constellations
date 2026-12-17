@@ -9,7 +9,6 @@ import {
   Callout,
   CheckList,
   FactGrid,
-  PriceCompare,
   ScheduleGrid,
   SplitBlocks,
   Subheading,
@@ -258,14 +257,6 @@ export default function App() {
           monthLabel={t.overview.scheduleMonthLabel}
           daysLabel={t.overview.scheduleDaysLabel}
         />
-
-        <Subheading>{t.overview.feesTitle}</Subheading>
-        <p className="max-w-3xl text-muted">{t.overview.feesLead}</p>
-        <PriceCompare columns={t.overview.fees} />
-
-        <Subheading>{t.overview.remittanceTitle}</Subheading>
-        <FactGrid items={t.overview.remittanceFacts} />
-        <p className="mt-6 max-w-3xl text-muted">{t.overview.feesNote}</p>
 
         <div className="mt-10">
           <LineCta label={t.overview.cta} />
